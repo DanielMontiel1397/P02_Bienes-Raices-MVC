@@ -1,16 +1,15 @@
 div(class="bg-indigo-700 py-5 hidden md:block")
-    div(class="container mx-auto flex justify-around")
-        nav(class="flex gap-6 items-center")
-            a(href="/categorias/1" class="text-sm font-semibold uppercase text-white relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:bg-white after:left-0 after:-bottom-1 after:transition-all after:duration-300 hover:after:w-full hover:text-indigo-200") Casas
-            a(href="/categorias/2" class="text-sm font-semibold uppercase text-white relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:bg-white after:left-0 after:-bottom-1 after:transition-all after:duration-300 hover:after:w-full hover:text-indigo-200") Departamentos
-            a(href="/categorias/3" class="text-sm font-semibold uppercase text-white relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:bg-white after:left-0 after:-bottom-1 after:transition-all after:duration-300 hover:after:w-full hover:text-indigo-200") Bodegas
-            a(href="/categorias/4" class="text-sm font-semibold uppercase text-white relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:bg-white after:left-0 after:-bottom-1 after:transition-all after:duration-300 hover:after:w-full hover:text-indigo-200") Terrenos
-            a(href="/categorias/5" class="text-sm font-semibold uppercase text-white relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:bg-white after:left-0 after:-bottom-1 after:transition-all after:duration-300 hover:after:w-full hover:text-indigo-200") Cabañas
+  div(class="container mx-auto flex justify-between items-center px-4")
 
-        
-        form(action="/buscador" method="POST" class="flex gap-3 items-center")
-            input(type="hidden" name="_csrf" value=csrfToken)
-            label(for="termino" class="text-sm uppercase font-bold text-white") Busqueda 
-            input(type="text" id="termino" name="termino" placeholder="Buscar Propiedades" class="p-2 rounded-lg shadow text-sm")
+    nav(class="flex gap-6 items-center")
+      a(href="/categorias/1" class="text-sm font-semibold uppercase text-white hover:text-indigo-200") Casas
+      a(href="/categorias/2" class="text-sm font-semibold uppercase text-white hover:text-indigo-200") Departamentos
+      a(href="/categorias/3" class="text-sm font-semibold uppercase text-white hover:text-indigo-200") Bodegas
+      a(href="/categorias/4" class="text-sm font-semibold uppercase text-white hover:text-indigo-200") Terrenos
+      a(href="/categorias/5" class="text-sm font-semibold uppercase text-white hover:text-indigo-200") Cabañas
 
-            input(type="submit" class="bg-indigo-800 hover:bg-indigo-400 rounded-lg text-white uppercase font-bold p-2 cursor-pointer text-sm" value="Buscar")
+    form(action="/buscador" method="POST" class="flex gap-3 items-center")
+      input(type="hidden" name="_csrf" value=csrfToken)
+      label(for="termino" class="text-sm uppercase font-bold text-white") Busqueda
+      input(type="text" id="termino" name="termino" placeholder="Buscar Propiedades" class="p-2 rounded-lg shadow text-sm")
+      input(type="submit" value="Buscar" class="bg-indigo-800 hover:bg-indigo-500 rounded-lg text-white uppercase font-bold p-2 cursor-pointer text-sm")

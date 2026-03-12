@@ -1,13 +1,25 @@
 extends ../layout/index
 
-block contenido 
-    div.py-2
-        h1.text-4xl.my-3.font-extrabold.text-center Bienes     
-            span.font-normal Raices 
-        h2.text-center.text-2xl.font-extrabold= pagina 
+block contenido
+  div(class="flex items-center justify-center min-h-screen")
 
-    div(class="bg-white shadow py-8 px-4 rounded-lg max-w-md mx-auto")
-        p(class=error ? 'bg-red-500' : 'bg-green-500').py-2.px-5.rounded-lg.w-full.font-bold.text-center.text-white.uppercase= mensaje
+    div(class="w-full max-w-md")
+
+      a(href="/")
+        h1(class="text-4xl font-extrabold text-center text-indigo-600")
+          | Bienes
+          span(class="font-normal text-gray-700") Raices
+
+      h2(class="text-center text-2xl font-bold mt-2 text-gray-700")= pagina
+
+      div(class="bg-white shadow-lg p-8 rounded-xl mt-6")
+
+        p(
+          class=(error ? 'bg-red-500' : 'bg-green-500') + ' py-2 px-5 rounded-lg w-full font-bold text-center text-white uppercase'
+        )= mensaje
 
         if !error
-            a(href="/auth/login" class="text-center font-bold text-sm text-slate-600 uppercase mt-10 block") Ya puedes Iniciar Sesión 
+          a(
+            href="/auth/login"
+            class="text-center font-bold text-sm text-gray-600 uppercase mt-8 block hover:text-indigo-600"
+          ) Ya puedes Iniciar Sesión

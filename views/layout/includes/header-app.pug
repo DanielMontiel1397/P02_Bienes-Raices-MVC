@@ -1,12 +1,16 @@
-header.bg-indigo-600.p-4 
-    .container.mx-auto.flex.justify-between.items-center 
-        a(href="/") 
-            h1.text-2xl.text-white.font-extrabold.text-center Bienes 
-                    pan.font-normal Raices
+header.bg-indigo-600.shadow-lg
+  .container.mx-auto.flex.justify-between.items-center.p-4.relative
 
-        nav(class="my-5 text-sm md:flex md:items-center md:gap-3 font-bold text-white") 
-            a(href="/auth/register") Crear Cuenta   
-            a(href="/auth/login") Iniciar Sesión
+    a(href="/")
+      h1.text-2xl.text-white.font-extrabold
+        | Bienes
+        span.font-normal Raices
+
+    button#menu-btn(type="button", class="md:hidden text-white text-3xl") ☰
+
+    nav#menu-nav(class="absolute left-0 top-full w-full bg-indigo-600 scale-y-0 origin-top transition-transform duration-300 md:static md:scale-y-100 md:w-auto md:bg-transparent md:flex md:items-center md:gap-6 text-white font-bold text-sm")
+
+      a(href="/auth/register", class="block px-6 py-3 hover:bg-indigo-500 md:hover:bg-transparent") Crear Cuenta
+      a(href="/auth/login", class="block px-6 py-3 hover:bg-indigo-500 md:hover:bg-transparent") Iniciar Sesión
 
 include navegadorCategoriasApp
-              
